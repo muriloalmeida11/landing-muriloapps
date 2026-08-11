@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GestãoSimples - Acesso Rápido</title>
+    <!-- Tailwind CSS via CDN para estilização rápida -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Biblioteca de ícones Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Configuração de cores baseada na identidade visual do aplicativo -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: '#10b981', // Verde esmeralda alinhado à interface
+                        brandDark: '#059669',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen p-6">
+    <div class="max-w-sm w-full flex flex-col items-center">
+        
+        <!-- Logomarca -->
+		<img src="logotipo-gemini-svg.svg" alt="Logo GestãoSimples" class="w-24 h-auto mb-4 drop-shadow-md">
+        
+        <!-- Título e Frase de Impacto -->
+        <div class="text-center space-y-2 mb-8">
+            <h1 class="text-3xl font-bold text-gray-900 tracking-tight">GestãoSimples</h1>
+            <p class="text-gray-600 font-medium">Gerencie com clareza, lucre mais.</p>
+        </div>
+
+        <!-- Botões de Ação -->
+        <div class="w-full space-y-4">
+            <!-- Botão Android (Primário) -->
+            <!-- Substitua o '#' pelo link real do Google Play Console quando publicado -->
+            <a href="https://play.google.com/apps/test/RQIlP_6Vmw4/ahAO29uNSOubSzn3S-wQkTVeFzgjakA-b1ANcyEgjz-9G1g_5OPKoE_UkwVPqb95bLLkC2-2skGKx-a6xK2-hB14hy" class="flex items-center justify-center w-full py-4 px-6 bg-brand hover:bg-brandDark text-white rounded-xl font-bold text-lg transition-all shadow-md hover:shadow-lg active:scale-95">
+                <i data-lucide="smartphone" class="mr-3 w-6 h-6"></i>
+                Baixar o App Android
+            </a>
+
+            <!-- Botão Web (Secundário) -->
+            <a href="https://gestaosimples.muriloapps.com.br" class="flex items-center justify-center w-full py-4 px-6 bg-white border-2 border-brand text-brand hover:bg-gray-50 rounded-xl font-bold text-lg transition-all shadow-sm hover:shadow-md active:scale-95">
+                <i data-lucide="globe" class="mr-3 w-6 h-6"></i>
+                Acessar a versão Web
+            </a>
+        </div>
+
+        <!-- Rodapé Minimalista -->
+        <div class="mt-12 text-sm text-gray-400">
+            &copy; 2026 Murilo Apps
+        </div>
+    </div>
+    
+    <script>
+        // Renderiza os ícones
+        lucide.createIcons();
+    </script>
+</body>
+</html>
